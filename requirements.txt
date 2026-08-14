@@ -1,0 +1,10 @@
+numpy
+torch
+torchvision
+rasterio
+opencv-python
+Pillow
+matplotlib
+scikit-learn
+tqdm
+streamlit
